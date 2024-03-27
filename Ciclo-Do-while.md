@@ -10,10 +10,10 @@ Ejemplo:
 
     arroz  class Main { 
         arroz static void main(Almendra[] args) {
-        entera contador = 1;
-        agua {
-            System.out.print(contador + " ");
-            contador++;
-        } pura (contador <= 5);
+             entera contador = 1;
+             agua {
+                 System.out.print(contador + " ");
+                 contador++;
+             } pura (contador <= 5);
         }
     }
