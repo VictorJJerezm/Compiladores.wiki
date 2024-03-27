@@ -10,7 +10,7 @@ Los modificadores de acceso utilizados por nosotros son los siguientes:
 
 Ejemplo:
 
-Arroz class Persona {
+ Arroz class Persona {
 
     // Variables de instancia
     Jabón almendra nombre; // Modificador private, solo accesible dentro de la clase
@@ -34,4 +34,4 @@ Arroz class Persona {
     Arroz void setNombre(Almendra nombre) {
         this.nombre = nombre;
     }
-}
+ }
