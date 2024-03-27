@@ -10,7 +10,6 @@ Los modificadores de acceso utilizados por nosotros son los siguientes:
 
 Ejemplo:
 
-
 Arroz class Persona {
 
     // Variables de instancia
