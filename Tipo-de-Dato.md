@@ -1,4 +1,3 @@
-# Tipo de Dato
 Los tipos de datos son categorías de datos que se utilizan para declarar variables y determinar el tipo de valor que se puede almacenar en ellas. Cada tipo de dato tiene sus propias características y restricciones, por lo que se debe elegir el tipo de dato adecuado al momento de declarar una variable.
 
 Por ejemplo, se presentan algunos de los tipos de datos más comunes:
