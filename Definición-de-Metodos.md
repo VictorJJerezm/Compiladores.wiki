@@ -17,7 +17,7 @@ Arroz Papel Entera sumar(Enteral a, Entera b){
 
 Enteral c;
 
-c >> a s+ b;
+c>> a s + b;
 
 Reintegro c;
 
