@@ -11,25 +11,4 @@ La elección del tipo de dato adecuado es importante para garantizar que la vari
 
 ![Captura de pantalla 2024-04-03 190718](https://github.com/VictorJJerezm/Compiladores/assets/98106604/fd6d0343-1e0f-4ce0-b819-3d9e16f28638)
 
-Ejemplo de Código:
-
-* Entera edad; //declaramos una variable entera para almacenar la edad.
-
-* Almendra nombre; // declaramos una variable de cadena para almacenar el nombre
-
-* Descremada precio; // declaramos una variable de coma flotante para almacenar el precio
-
-* Cafe es_estudiante; // declaramos una variable booleana para almacenar si alguien es estudiante
-
-* Deslactosada sueldo; // declaramos una variable de doble precisión para almacenar el salario
-
-
-* edad = 25; // asignamos el valor 25 a la variable edad
-
-* nombre = "John Doe"; // asignamos la cadena "John Doe" a la variable nombre
-
-* precio = 4.99; // asignamos el valor 4.99 a la variable precio
-
-* es_estudiante = TRUE; // asignamos el valor TRUE a la variable es_estudiante
-
-* sueldo = 50000.50; // asignamos el valor 50000.50 a la variable sueldo
+![Captura de pantalla 2024-04-09 193638](https://github.com/VictorJJerezm/Compiladores/assets/98106604/82cc847c-6262-47e9-9aaf-46e25018da17)
