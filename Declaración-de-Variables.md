@@ -1,1 +1,1 @@
-Declaración de Variables
+Se deberá escribir primero el tipo de variable que será, seguido de un espacio, seguido del nombre de la variable. Si existen más variables que se deseen escribir en la misma línea, se deberá escribir una coma después de la primera variable, seguido de un espacio, seguido el nombre de la variable.
