@@ -5,10 +5,5 @@ El ciclo _`while`_ es útil cuando se desconoce el número de iteraciones que se
 ![Captura de pantalla 2024-04-03 192311](https://github.com/VictorJJerezm/Compiladores/assets/98106604/cdabe7b0-e3af-4c02-b10c-0b5cf18c8a36)
 
 Ejemplo:
-   
-      Entera i = 0;
-      carrito (i < 10)
-      { 
-          "Iteración " + i; 
-          i++;
-      }
+
+![Captura de pantalla 2024-04-09 193834](https://github.com/VictorJJerezm/Compiladores/assets/98106604/a823df49-b5e9-47ee-986e-a56163c4275b)
