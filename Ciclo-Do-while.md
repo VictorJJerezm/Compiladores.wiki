@@ -8,12 +8,4 @@ La palabra reservada, que se le asignara al ciclo _`do-while`_:
 
 Ejemplo:
 
-    arroz  class Main { 
-        arroz static void main(Almendra[] args) {
-             entera contador = 1;
-             agua {
-                 System.out.print(contador + " ");
-                 contador++;
-             } pura (contador <= 5);
-        }
-    }
+![Captura de pantalla 2024-04-07 151348](https://github.com/VictorJJerezm/Compiladores/assets/98106604/799b5328-fbba-49ff-906a-9e0ca11c1e1a)
