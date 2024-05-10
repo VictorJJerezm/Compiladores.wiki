@@ -1,7 +1,7 @@
-<CM-salida: cadena o variable a imprimir>
+muestra "Texto a mostrar en pantalla"
 
 Ejemplo:
 
-<CM-salida: edad>
+muestra: edad
 
-<CM-salida: "Esto es una cadena a imprimir">
+muestra: "Esto es una cadena a imprimir"
