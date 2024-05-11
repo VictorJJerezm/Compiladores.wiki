@@ -7,8 +7,10 @@ Un operador lógico es un símbolo o conjunto de símbolos que se utilizan para 
 
 Ejemplo AND:
 
-![image](https://github.com/VictorJJerezm/Compiladores/assets/98106604/ab93340e-1f65-4ffd-a87e-f2a81294fb04)
+![image](https://github.com/VictorJJerezm/Compiladores/assets/98106604/0c2c382c-13c3-4201-99b5-5cd026774d9c)
+
 
 Ejemplo OR:
 
-![image](https://github.com/VictorJJerezm/Compiladores/assets/98106604/126aa21d-885b-4929-b7cc-c28edd8701d4)
+![image](https://github.com/VictorJJerezm/Compiladores/assets/98106604/a6a6ed8d-3b97-4111-8271-0104ecc9bbb9)
+
