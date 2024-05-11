@@ -1,9 +1,7 @@
 Finaliza la ejecución de la función o métodos y especifica un valor para ser devuelto a quien llama a la función.
 
-Ejemplo "Multiplicación":
+Ejemplo:
 
-    Arroz Papel Entera(Quetzal a, Quetzal b)
-    {
-    Reintegro a m+ b;
-    }
+![image](https://github.com/VictorJJerezm/Compiladores/assets/98106604/a99ab7de-fece-4e80-97fc-31fcdd8dab68)
+
 
