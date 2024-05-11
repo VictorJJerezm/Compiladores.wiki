@@ -6,4 +6,4 @@ El ciclo _`while`_ es útil cuando se desconoce el número de iteraciones que se
 
 Ejemplo:
 
-![Captura de pantalla 2024-04-09 193834](https://github.com/VictorJJerezm/Compiladores/assets/98106604/a823df49-b5e9-47ee-986e-a56163c4275b)
+![image](https://github.com/VictorJJerezm/Compiladores/assets/98106604/33481b52-5d2e-44e2-b415-6ee4b43bbe6c)
