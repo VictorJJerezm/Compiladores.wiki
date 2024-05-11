@@ -6,4 +6,4 @@ El ciclo for se utiliza comúnmente para recorrer arreglos, listas o colecciones
 
 Código Ejemplo:
 
-![Captura de pantalla 2024-04-09 193945](https://github.com/VictorJJerezm/Compiladores/assets/98106604/5892885a-260a-4f22-b21e-d1cd8b4dc96a)
+![image](https://github.com/VictorJJerezm/Compiladores/assets/98106604/5f3a7779-15dc-47d7-82c0-eee8cecfc71b)
