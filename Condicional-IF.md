@@ -2,9 +2,10 @@ Estructura de control que permite ejecutar cierto bloque de código si se cumple
 
 Ejemplo Estructura:
 
-![image](https://github.com/VictorJJerezm/Compiladores/assets/98106604/af76541d-c715-4c3b-9ff9-6cc6b7896001)
+![image](https://github.com/VictorJJerezm/Compiladores/assets/98106604/6dc66bdc-497d-4a8b-a030-fa967a2d7e61)
 
 
 Ejemplo:
 
-![image](https://github.com/VictorJJerezm/Compiladores/assets/98106604/7dc73674-4919-46b1-b390-8c588a2b4a5f)
+![image](https://github.com/VictorJJerezm/Compiladores/assets/98106604/cb649cf4-14de-4f9e-b6e6-b5e384a7cbb0)
+
