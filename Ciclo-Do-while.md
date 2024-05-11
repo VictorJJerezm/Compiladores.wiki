@@ -8,4 +8,5 @@ La palabra reservada, que se le asignara al ciclo _`do-while`_:
 
 Ejemplo:
 
-![Captura de pantalla 2024-04-07 151348](https://github.com/VictorJJerezm/Compiladores/assets/98106604/799b5328-fbba-49ff-906a-9e0ca11c1e1a)
+![image](https://github.com/VictorJJerezm/Compiladores/assets/98106604/2a9501bc-adc9-416c-97ea-401d606b5853)
+
