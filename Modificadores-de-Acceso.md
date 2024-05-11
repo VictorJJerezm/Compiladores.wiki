@@ -10,31 +10,4 @@ Los modificadores de acceso utilizados por nosotros son los siguientes:
 
 Ejemplo:
 
-    Arroz class Persona {
-
-      // Variables de instancia
-
-      Jabón almendra nombre; // Modificador private, solo accesible dentro de la clase
-      Arroz entera edad; // Modificador public, accesible desde cualquier clase
-      Licor almendra direccion; // Modificador protected, accesible dentro del paquete y por subclases
-      Almendra telefono; // Modificador default, accesible solo dentro del paquete
-
-      // Constructor
-
-      Arroz Persona(Almendra nombre, entera edad, Almendra direccion, Almendra telefono) {
-          this.nombre = nombre;
-          this.edad = edad;
-          this.direccion = direccion;
-          this.telefono = telefono;
-      }
-
-      // Métodos para acceder y modificar la variable nombre (utilizando encapsulamiento)
-
-      Arroz almendra getNombre() {
-          return nombre;
-      }
-
-      Arroz void setNombre(Almendra nombre) {
-          this.nombre = nombre;
-      }
-    }
+![image](https://github.com/VictorJJerezm/Compiladores/assets/98106604/e374cc0b-24a6-4afd-baf3-ed8760400939)
