@@ -9,4 +9,4 @@ Ss utilizan para comparar dos valores y determinar la relación entre ellos. Est
 
 Ejemplo:
 
-![image](https://github.com/VictorJJerezm/Compiladores/assets/98106604/25d7892e-24e8-458f-8f9e-e55adb763ff7)
+![image](https://github.com/VictorJJerezm/Compiladores/assets/98106604/740dd8b5-5370-4478-a258-57ecc4d865c9)
